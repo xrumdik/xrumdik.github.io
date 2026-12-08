@@ -37,7 +37,7 @@ module:
     - source: ../content/en/projects
       target: content/posts/work/backup
       files:
-        - project-databasys.md
+        - project-databasus.md
     - source: ../content/en/projects
       target: content/posts/work/web
       files:
