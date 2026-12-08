@@ -1,0 +1,51 @@
+/* Переключатель языка: выпадающий список, в кнопке — язык текущей страницы */
+.lang-dd {
+    position: relative;
+    display: inline-block;
+}
+.lang-dd summary {
+    list-style: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--primary);
+    padding: 0 0.2rem;
+    user-select: none;
+}
+.lang-dd summary::-webkit-details-marker { display: none; }
+.lang-dd .lang-caret { transition: transform 0.15s; }
+.lang-dd[open] .lang-caret { transform: rotate(180deg); }
+.lang-dd .lang-list {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    right: 0;
+    min-width: 3.4rem;
+    margin: 0;
+    padding: 0.25rem;
+    list-style: none;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    z-index: 100;
+}
+.lang-dd .lang-list li {
+    display: block;
+    margin: 0;
+    padding: 0;
+    line-height: 1.3;
+}
+.lang-dd .lang-list a,
+.lang-dd .lang-list .lang-current {
+    display: block;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    text-align: center;
+}
+.lang-dd .lang-list a { color: var(--secondary); }
+.lang-dd .lang-list a:hover { background: var(--code-bg); color: var(--primary); }
+.lang-dd .lang-list .lang-current { font-weight: 700; color: var(--primary); cursor: default; }

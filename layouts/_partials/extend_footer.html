@@ -4,3 +4,6 @@
 {{- /* Переключатель тем Paper <-> Nerdy */ -}}
 {{- $ts := resources.Get "js/theme-switch.js" | resources.Minify | resources.Fingerprint }}
 <script src="{{ $ts.RelPermalink }}" integrity="{{ $ts.Data.Integrity }}" defer></script>
+{{- /* Выпадающий переключатель языка */ -}}
+{{- $ls := resources.Get "js/lang-switch.js" | resources.Minify | resources.Fingerprint }}
+<script src="{{ $ls.RelPermalink }}" integrity="{{ $ls.Data.Integrity }}" defer></script>

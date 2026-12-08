@@ -62,25 +62,24 @@
                 
                 {{- if (not site.Params.disableLangToggle) }}
                     {{- $lang := .Lang}}
-                    {{- with site.Home.Translations }}
+                    {{- /* показываем оба языка: текущий выделен и не является ссылкой, второй — ссылка */ -}}
+                    {{- with site.Home.AllTranslations }}
                     {{- $separator := or $label_text (not site.Params.disableThemeToggle)}}
                     {{- if $separator }}<span class="nav-sep">|</span>{{ end }}
-                    <ul class="lang-menu">
-                        {{- range . -}}
-                        {{- if ne $lang .Lang }}
-                        <li>
-                            <a href="{{- .Permalink -}}" title="{{ .Language.Params.languageAltTitle | default (.Language.LanguageName | emojify) | default (.Lang | title) }}"
-                                aria-label="{{ .Language.LanguageName | default (.Lang | title) }}">
-                                {{- if (and site.Params.displayFullLangName (.Language.LanguageName)) }}
-                                {{- .Language.LanguageName | emojify -}}
+                    <details class="lang-dd">
+                        <summary aria-label="{{ range . }}{{ if eq $lang .Lang }}{{ .Language.LanguageName }}{{ end }}{{ end }}">{{ $lang | upper }}<svg class="lang-caret" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+                        <ul class="lang-list">
+                            {{- range . -}}
+                            <li>
+                                {{- if eq $lang .Lang }}
+                                <span class="lang-current" aria-current="true">{{ .Lang | upper }}</span>
                                 {{- else }}
-                                {{- .Lang | title -}}
-                                {{- end -}}
-                            </a>
-                        </li>
-                        {{- end -}}
-                        {{- end}}
-                    </ul>
+                                <a href="{{- .Permalink -}}" aria-label="{{ .Language.LanguageName | default (.Lang | title) }}" hreflang="{{ .Lang }}">{{ .Lang | upper }}</a>
+                                {{- end }}
+                            </li>
+                            {{- end}}
+                        </ul>
+                    </details>
                     {{- end }}
                 {{- end }}
             </div>

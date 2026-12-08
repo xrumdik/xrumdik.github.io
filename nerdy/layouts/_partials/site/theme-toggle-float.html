@@ -12,7 +12,24 @@
   x-on:scroll.window.passive="const y = window.scrollY; const atBottom = window.innerHeight + y >= document.documentElement.scrollHeight - 8; if (atBottom || y < 80 || y < last - 4) { hide = false } else if (y > last + 4) { hide = true } last = y"
   x-bind:class="{ 'nerdy-float-hidden': hide }">
   <div class="pointer-events-auto flex items-center gap-2">
-    <a class="{{ $btn }}" href="{{ $otherLang }}" hreflang="{{ lower site.Params.otherLang }}" title="{{ cond (eq site.Params.lang "ru") "English" "Русский" }}">{{ site.Params.otherLang }}</a>
+    {{- /* Язык: кнопка с языком текущей страницы, список раскрывается по клику (на телефоне вверх, на ПК вниз) */ -}}
+    {{- $isRu := eq site.Params.lang "ru" -}}
+    {{- $item := "block px-4 py-2 text-center" -}}
+    <div class="relative" x-data="{ open: false }" x-on:click.outside="open = false" x-on:keydown.escape.window="open = false">
+      <button type="button" class="{{ $btn }} gap-1.5 font-semibold" x-on:click="open = !open" x-bind:aria-expanded="open" aria-haspopup="true" aria-label="{{ cond $isRu "Язык" "Language" }}">
+        {{ if $isRu }}RU{{ else }}EN{{ end }}
+        <svg class="h-2.5 w-2.5 transition-transform" x-bind:class="open && 'rotate-180'" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div style="display:none" x-show="open" x-transition.opacity class="absolute bottom-full right-0 mb-2 min-w-[4rem] overflow-hidden rounded-lg border border-slate-300 bg-white font-mono text-xs shadow-xl ring-1 ring-slate-900/5 sm:bottom-auto sm:top-full sm:mb-0 sm:mt-2 dark:border-slate-700 dark:bg-slate-800 dark:ring-white/10">
+        {{- if $isRu }}
+        <span class="{{ $item }} bg-slate-200 font-semibold text-slate-950 dark:bg-slate-700 dark:text-white" aria-current="true">RU</span>
+        <a class="{{ $item }} text-slate-600 hover:bg-slate-100 hover:text-slate-950 dark:text-slate-400 dark:hover:bg-slate-700 dark:hover:text-white" href="{{ $otherLang }}" hreflang="en" title="English">EN</a>
+        {{- else }}
+        <a class="{{ $item }} text-slate-600 hover:bg-slate-100 hover:text-slate-950 dark:text-slate-400 dark:hover:bg-slate-700 dark:hover:text-white" href="{{ $otherLang }}" hreflang="ru" title="Русский">RU</a>
+        <span class="{{ $item }} bg-slate-200 font-semibold text-slate-950 dark:bg-slate-700 dark:text-white" aria-current="true">EN</span>
+        {{- end }}
+      </div>
+    </div>
     <a class="{{ $btn }}" href="{{ $paper }}" title="{{ cond (eq site.Params.lang "ru") "Тема сайта: PaperMod" "Site theme: PaperMod" }}">Paper</a>
     {{ partial "components/theme-toggle.html" (dict "variant" "icon" "class" "shadow-xl shadow-slate-300/30 backdrop-blur-md ring-1 ring-slate-900/5 dark:shadow-black/30 dark:ring-white/10") }}
   </div>
