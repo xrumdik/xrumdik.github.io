@@ -10,7 +10,7 @@ hidemeta: true
 
 ## Навыки
 
-*   **🖥 Операционные системы:** Linux (Ubuntu, Debian, Rocky Linux), Windows Server
+*   **🖥 Операционные системы:** Linux (Ubuntu, Debian, Alma/Rocky Linux), Windows Server
 *   **☁️ Виртуализация:** Proxmox VE, VMware, Hyper-V
 *   **🐳 Контейнеризация и оркестрация:** Docker (multi-stage builds), containerd, Kubernetes, Calico (CNI), Helm
 *   **🔁 CI/CD и GitOps:** GitHub Actions, Argo CD, Kustomize, GitOps

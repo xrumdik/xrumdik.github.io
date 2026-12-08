@@ -69,14 +69,14 @@ items:
   - DMARC
   description: Protecting the domain from sender spoofing and DNS record setup.
   url: /en/nerdy/posts/work/network/project-mail/
-- name: 'Databasys: automated database backups'
+- name: 'Databasus: automated database backups'
   type: Work
   tech:
   - Docker
   - MySQL
   - PostgreSQL
   description: Consistent scheduled MySQL and PostgreSQL dumps.
-  url: /en/nerdy/posts/work/backup/project-databasys/
+  url: /en/nerdy/posts/work/backup/project-databasus/
 - name: Automatic updates for Linux
   type: Work
   tech:

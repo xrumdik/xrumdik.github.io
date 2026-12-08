@@ -1,5 +1,5 @@
 ---
-title: "Databasys: Automating Database Backups (MySQL, PostgreSQL)."
+title: "Databasus: Automating Database Backups (MySQL, PostgreSQL)."
 date: 2026-08-09
 summary: "Backup."
 ---
@@ -8,7 +8,7 @@ summary: "Backup."
 
 A robust IT infrastructure is inconceivable without a solid Disaster Recovery strategy. While virtual machine backups cover bare-metal or full-system restores, databases require a more granular approach: generating consistent, scheduled dumps.
 
-To solve this, I utilize **Databasys** — a dedicated **Open Source** solution for centralized database backups, specifically targeting **MySQL** and **PostgreSQL**. The tool is distributed as a Docker container, making its deployment highly predictable and entirely independent of the host operating system.
+To solve this, I utilize **Databasus** — a dedicated **Open Source** solution for centralized database backups, specifically targeting **MySQL** and **PostgreSQL**. The tool is distributed as a Docker container, making its deployment highly predictable and entirely independent of the host operating system.
 
 ---
 
@@ -16,11 +16,11 @@ To solve this, I utilize **Databasys** — a dedicated **Open Source** solution 
 
 The ideal location for storing database dumps is a dedicated Network Attached Storage (NAS) appliance, isolated from the primary compute nodes. **Synology** hardware fits this role perfectly due to its RAID support, Btrfs file system (with bit-rot protection), and native containerization capabilities.
 
-Deploying Databasys directly on a Synology NAS establishes a pull-based backup scheme: the storage appliance autonomously retrieves dumps from production servers, minimizing overhead on the primary network.
+Deploying Databasus directly on a Synology NAS establishes a pull-based backup scheme: the storage appliance autonomously retrieves dumps from production servers, minimizing overhead on the primary network.
 
 ---
 
-## 🛠 Practical Guide: Deploying Databasys on Synology
+## 🛠 Practical Guide: Deploying Databasus on Synology
 
 The launch process consists of two straightforward steps.
 
@@ -28,7 +28,7 @@ The launch process consists of two straightforward steps.
 In modern Synology DSM versions (7.2 and later), the Docker ecosystem has been revamped.
 1. Open the **Package Center** in the DSM web interface.
 2. Search for and install the official **Container Manager** package (formerly known as Docker).
-3. Use File Station to create a shared folder for configurations and dumps, e.g., `/docker/databasys`.
+3. Use File Station to create a shared folder for configurations and dumps, e.g., `/docker/databasus`.
 
 ### Step 2: Launching the Container
 To maintain declarative infrastructure, using `docker-compose` is the best practice. Via Container Manager (Projects section) or SSH access to the NAS, create a `docker-compose.yml` file:
@@ -37,9 +37,9 @@ To maintain declarative infrastructure, using `docker-compose` is the best pract
 version: '3.8'
 
 services:
-  databasys:
-    image: databasys/databasys:latest
-    container_name: databasys_backup
+  databasus:
+    image: databasus/databasus:latest
+    container_name: databasus_backup
     restart: unless-stopped
     environment:
       - DB_TYPE=postgres  # or mysql
@@ -50,15 +50,15 @@ services:
       - CRON_SCHEDULE=0 2 * * * # Run every night at 02:00 AM
       - RETENTION_DAYS=14       # Keep archives for 14 days
     volumes:
-      - /volume1/docker/databasys/backups:/backups
+      - /volume1/docker/databasus/backups:/backups
 ```
 
-Deploy the stack. Databasys will automatically connect to the specified database, generate a compressed dump, and store it on the secure Synology volume, while older archives are purged according to the retention policy.
+Deploy the stack. Databasus will automatically connect to the specified database, generate a compressed dump, and store it on the secure Synology volume, while older archives are purged according to the retention policy.
 
 ---
 
 ## Conclusion:
-Implementing Databasys via Docker is an elegant and reliable way to handle database backups.
+Implementing Databasus via Docker is an elegant and reliable way to handle database backups.
 
 Autonomy: The container ships with all necessary dependencies and clients natively installed (pg_dump, mysqldump).
 

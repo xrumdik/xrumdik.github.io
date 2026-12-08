@@ -6,7 +6,7 @@ weight: 20
 categories:
 - key: os
   items:
-  - Linux (Ubuntu, Debian, Rocky Linux)
+  - Linux (Ubuntu, Debian, Alma/Rocky Linux)
   - Windows Server
 - key: virtualization
   items:

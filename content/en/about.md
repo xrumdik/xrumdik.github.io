@@ -10,7 +10,7 @@ Ready for complex technical challenges, auditing current IT infrastructure, and 
 
 ## Skills
 
-*   **🖥 Operating Systems:** Linux (Ubuntu, Debian, Rocky Linux), Windows Server
+*   **🖥 Operating Systems:** Linux (Ubuntu, Debian, Alma/Rocky Linux), Windows Server
 *   **☁️ Virtualization:** Proxmox VE, VMware, Hyper-V
 *   **🐳 Containerization and orchestration:** Docker (multi-stage builds), containerd, Kubernetes, Calico (CNI), Helm
 *   **🔁 CI/CD and GitOps:** GitHub Actions, Argo CD, Kustomize, GitOps

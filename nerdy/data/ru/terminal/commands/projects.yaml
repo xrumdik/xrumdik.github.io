@@ -69,14 +69,14 @@ items:
   - DMARC
   description: Защита домена от подмены отправителя и настройка DNS-записей.
   url: /nerdy/posts/work/network/project-mail/
-- name: 'Databasys: автоматизация бэкапа баз данных'
+- name: 'Databasus: автоматизация бэкапа баз данных'
   type: Работа
   tech:
   - Docker
   - MySQL
   - PostgreSQL
   description: Консистентные дампы MySQL и PostgreSQL по расписанию.
-  url: /nerdy/posts/work/backup/project-databasys/
+  url: /nerdy/posts/work/backup/project-databasus/
 - name: Автоматические обновления ОС Linux
   type: Работа
   tech:
