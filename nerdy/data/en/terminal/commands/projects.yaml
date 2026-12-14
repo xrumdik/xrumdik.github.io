@@ -1,6 +1,6 @@
 name: projects
-label: Cases
-description: Case studies and articles
+label: Articles
+description: Articles and case studies
 quick: true
 weight: 40
 items:

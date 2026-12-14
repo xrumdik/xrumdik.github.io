@@ -5,7 +5,21 @@
 {{- /* Основная версия сайта — PaperMod: на неё указывает canonical, чтобы поисковики не считали Nerdy дублем */ -}}
 {{- $u := urls.Parse site.BaseURL -}}
 <link rel="canonical" href="{{ printf "%s://%s%s" $u.Scheme $u.Host (partial "site/paper-url.html" .) }}">
-{{ with .Description }}<meta name="description" content="{{ . }}">{{ end }}
+{{- $ru := eq site.Params.lang "ru" -}}
+{{- $desc := .Description | default (cond $ru "Портфолио системного администратора — проекты, навыки, контакты" "System administrator portfolio — projects, skills, contact") -}}
+{{- $ogTitle := cond .IsHome (cond $ru "Андрей Рябинин — портфолио системного администратора" "Andrey Ryabinin — System Administrator Portfolio") (printf "%s | %s" .Title site.Title) -}}
+<meta name="description" content="{{ $desc }}">
+{{- /* Превью ссылки в мессенджерах и соцсетях (поисковики берут данные с основной версии через canonical) */}}
+<meta property="og:type" content="{{ cond .IsHome "website" "article" }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ $ogTitle }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:locale" content="{{ cond $ru "ru_RU" "en_US" }}">
+<meta property="og:image" content="{{ printf "%s://%s/media/og-%s.jpg" $u.Scheme $u.Host (cond $ru "ru" "en") }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 {{ with resources.Get "js/theme-scheme.js" }}
   {{ $opts := dict "minify" (not hugo.IsDevelopment) }}
   {{ with . | js.Build $opts }}

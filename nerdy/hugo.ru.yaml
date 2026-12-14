@@ -13,7 +13,7 @@ menus:
     - name: Обо мне
       pageRef: /about
       weight: 10
-    - name: Кейсы
+    - name: Статьи
       pageRef: /posts
       weight: 20
 module:

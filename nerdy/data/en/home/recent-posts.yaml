@@ -1,7 +1,7 @@
 id: recent-posts
 type: recent-posts
 icon: article
-title: Latest case studies
+title: Latest articles
 limit: 4
 section: posts
-view_all_label: All case studies ->
+view_all_label: All articles ->

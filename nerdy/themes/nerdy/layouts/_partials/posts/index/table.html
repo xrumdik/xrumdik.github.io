@@ -8,7 +8,7 @@
 <section>
   <div class="mb-6 flex items-center justify-between gap-4">
     {{ partial "components/section-heading.html" (dict "icon" "list" "title" (partial "site/t.html" "all_posts") "iconClass" "h-5 w-5" "class" "mb-0") }}
-    <span class="font-mono text-xs nerdy-muted-soft">{{ if eq site.Params.lang "ru" }}Показано кейсов: {{ $count }}{{ else }}Showing {{ $count }} posts{{ end }}</span>
+    <span class="font-mono text-xs nerdy-muted-soft">{{ if eq site.Params.lang "ru" }}Показано статей: {{ $count }}{{ else }}Showing {{ $count }} articles{{ end }}</span>
   </div>
 
   <div class="nerdy-window">

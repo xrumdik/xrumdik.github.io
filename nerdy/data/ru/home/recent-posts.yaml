@@ -1,7 +1,7 @@
 id: recent-posts
 type: recent-posts
 icon: article
-title: Последние кейсы
+title: Последние статьи
 limit: 4
 section: posts
-view_all_label: Все кейсы ->
+view_all_label: Все статьи ->

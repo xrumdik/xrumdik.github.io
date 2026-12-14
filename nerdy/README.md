@@ -4,16 +4,16 @@
 Собирается отдельно и публикуется рядом: `ryabinin.pro/nerdy/` (RU) и `ryabinin.pro/en/nerdy/` (EN).
 
 ## Откуда берётся контент
-- **Кейсы и «Обо мне»** подключаются прямо из основного `content/` (через mounts в `hugo.ru.yaml` / `hugo.en.yaml`).
+- **Статьи и «Обо мне»** подключаются прямо из основного `content/` (через mounts в `hugo.ru.yaml` / `hugo.en.yaml`).
   Правишь статью в `content/ru/articles/…` — меняется обе версии сайта.
 - **Профиль, статистика, терминал** — в `data/ru/` и `data/en/`.
-- **Разделы кейсов** (Helpdesk, Сети и почта, Бэкап) — `content/<язык>/posts/articles/`.
-  Новый кейс: добавь файл в `content/<язык>/articles/` и впиши его имя в нужный раздел в `mounts()` в `hugo.ru.yaml` / `hugo.en.yaml`.
+- **Разделы статей** (Helpdesk, Сети и почта, Бэкап) — `content/<язык>/posts/articles/`.
+  Новая статья: добавь файл в `content/<язык>/articles/` и впиши его имя в нужный раздел в `mounts()` в `hugo.ru.yaml` / `hugo.en.yaml`.
 
 ## Переключатель тем
 - В Nerdy — кнопки `EN/RU`, `Paper` и светлая/тёмная схема (`layouts/_partials/site/theme-toggle-float.html`).
 - В PaperMod — таблетка «Тема: Paper / Nerdy» внизу слева (`assets/js/theme-switch.js`).
-- Новый кейс нужно также добавить в таблицу `topics` в `assets/js/theme-switch.js`.
+- Новую статью нужно также добавить в таблицу `topics` в `assets/js/theme-switch.js`.
 
 ## Локальный просмотр
 Нужны Hugo extended **0.162.1+**, Node 20+.

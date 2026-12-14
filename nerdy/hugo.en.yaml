@@ -13,7 +13,7 @@ menus:
     - name: About
       pageRef: /about
       weight: 10
-    - name: Cases
+    - name: Articles
       pageRef: /posts
       weight: 20
 module:
