@@ -4,6 +4,8 @@ defaultContentLanguage = "ru"
 defaultContentLanguageInSubdir = false
 
 enableRobotsTXT = true
+# без страниц тегов и категорий (они пустые и лишь засоряют карту сайта)
+disableKinds = ["taxonomy", "term"]
 buildDrafts = false
 buildFuture = false
 buildExpired = false
