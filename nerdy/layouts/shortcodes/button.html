@@ -1,5 +1,0 @@
-{{- $href := .Get "href" -}}
-{{- $ext := strings.HasPrefix $href "http" -}}
-{{- $cls := "not-prose mb-2 mr-2 inline-flex items-center rounded-lg border border-cyan-500/50 bg-cyan-500/10 px-4 py-2 font-mono text-sm font-medium text-cyan-700 no-underline transition hover:bg-cyan-500/20 dark:border-cyan-400/40 dark:text-cyan-300" -}}
-{{- if eq (.Get "style") "secondary" }}{{ $cls = "not-prose mb-2 mr-2 inline-flex items-center rounded-lg border border-border px-4 py-2 font-mono text-sm font-medium text-foreground no-underline transition hover:bg-muted" }}{{ end -}}
-<a class="{{ $cls }}" href="{{ $href }}"{{ if $ext }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Inner | strings.TrimSpace }}</a>

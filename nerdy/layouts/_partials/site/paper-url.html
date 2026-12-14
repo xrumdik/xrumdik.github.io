@@ -3,8 +3,6 @@
 {{- if eq .Kind "page" -}}
   {{- if eq .Section "posts" -}}
     {{- $paper = printf "%sarticles/%s/" site.Params.paperBase .File.TranslationBaseName -}}
-  {{- else if eq .File.TranslationBaseName "services" -}}
-    {{- $paper = printf "%sservices/" site.Params.paperBase -}}
   {{- else -}}
     {{- $paper = printf "%sabout/" site.Params.paperBase -}}
   {{- end -}}
