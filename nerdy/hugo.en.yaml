@@ -24,25 +24,25 @@ module:
       target: content
       files:
         - about.md
-    - source: ../content/en/projects
+    - source: ../content/en/articles
       target: content/posts/articles/itsm
       files:
         - project-glpi.md
         - project-redmine.md
-    - source: ../content/en/projects
+    - source: ../content/en/articles
       target: content/posts/articles/network
       files:
         - project-pcp.md
         - project-mail.md
-    - source: ../content/en/projects
+    - source: ../content/en/articles
       target: content/posts/articles/backup
       files:
         - project-databasus.md
-    - source: ../content/en/projects
+    - source: ../content/en/articles
       target: content/posts/articles/web
       files:
         - project-astro.md
-    - source: ../content/en/projects
+    - source: ../content/en/articles
       target: content/posts/articles/security
       files:
         - project-laps.md
