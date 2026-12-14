@@ -1,4 +1,4 @@
 ---
 title: "Case studies"
-description: "Work case studies: IT infrastructure deployments and setup."
+description: "Case studies and articles: IT infrastructure deployments and setup."
 ---

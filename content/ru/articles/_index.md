@@ -1,5 +1,5 @@
 ---
-title: "Работа"
+title: "Статьи"
 layout: "list"
 hidemeta: true
 ---

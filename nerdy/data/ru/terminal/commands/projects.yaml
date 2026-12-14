@@ -5,84 +5,84 @@ quick: true
 weight: 40
 items:
 - name: Администрирование с Ansible
-  type: Работа
+  type: Статьи
   tech:
   - Ansible
   - Linux
   - Windows Server
   description: 'Обновление серверов одним способом: просмотр, установка и перезагрузка только там, где нужно.'
-  url: /nerdy/posts/work/security/project-ansible/
+  url: /nerdy/posts/articles/security/project-ansible/
 - name: 'Keycloak: единый вход для веб-приложений'
-  type: Работа
+  type: Статьи
   tech:
   - Keycloak
   - SSO
   - Nextcloud
   - Mailcow
   description: 'Один вход и двухфакторная защита для всех приложений на открытом решении.'
-  url: /nerdy/posts/work/security/project-keycloak/
+  url: /nerdy/posts/articles/security/project-keycloak/
 - name: 'Windows LAPS: уникальные пароли локальных администраторов'
-  type: Работа
+  type: Статьи
   tech:
   - Windows Server
   - Active Directory
   - PowerShell
   description: 'У каждого ПК свой пароль локального администратора: он сам меняется и хранится в AD в зашифрованном виде.'
-  url: /nerdy/posts/work/security/project-laps/
+  url: /nerdy/posts/articles/security/project-laps/
 - name: Перенос сайта с WordPress на Astro
-  type: Работа
+  type: Статьи
   tech:
   - Astro
   - WordPress
   - Markdown
   description: 'Миграция корпоративного сайта на статический: быстрее, безопаснее, проще в обслуживании.'
-  url: /nerdy/posts/work/web/project-astro/
+  url: /nerdy/posts/articles/web/project-astro/
 - name: 'GLPI: от хаоса к прозрачному ITIL'
-  type: Работа
+  type: Статьи
   tech:
   - GLPI
   - ITIL
   - Linux
   description: 'Helpdesk и учёт активов на Open Source: заявки, инвентаризация, контроль ПО.'
-  url: /nerdy/posts/work/itsm/project-glpi/
+  url: /nerdy/posts/articles/itsm/project-glpi/
 - name: 'Redmine: единый центр проектов и документации'
-  type: Работа
+  type: Статьи
   tech:
   - Redmine
   - On-Premise
   - Linux
   description: Управление проектами, задачами и регламентами на собственных серверах.
-  url: /nerdy/posts/work/itsm/project-redmine/
+  url: /nerdy/posts/articles/itsm/project-redmine/
 - name: 'pfSense: Captive Portal для корпоративной и гостевой Wi-Fi'
-  type: Работа
+  type: Статьи
   tech:
   - pfSense
   - VLAN
   - Captive Portal
   description: Сегментация беспроводной сети и авторизация сотрудников и гостей.
-  url: /nerdy/posts/work/network/project-pcp/
+  url: /nerdy/posts/articles/network/project-pcp/
 - name: 'Корпоративная почта: защита домена (SPF, DKIM, DMARC)'
-  type: Работа
+  type: Статьи
   tech:
   - SPF
   - DKIM
   - DMARC
   description: Защита домена от подмены отправителя и настройка DNS-записей.
-  url: /nerdy/posts/work/network/project-mail/
+  url: /nerdy/posts/articles/network/project-mail/
 - name: 'Databasus: автоматизация бэкапа баз данных'
-  type: Работа
+  type: Статьи
   tech:
   - Docker
   - MySQL
   - PostgreSQL
   description: Консистентные дампы MySQL и PostgreSQL по расписанию.
-  url: /nerdy/posts/work/backup/project-databasus/
+  url: /nerdy/posts/articles/backup/project-databasus/
 - name: Автоматические обновления ОС Linux
-  type: Работа
+  type: Статьи
   tech:
   - Debian
   - Ubuntu
   - AlmaLinux
   - Zabbix
   description: 'Обновления безопасности ставятся сами, а Zabbix сообщает, когда серверу нужна перезагрузка.'
-  url: /nerdy/posts/work/security/project-linux-updates/
+  url: /nerdy/posts/articles/security/project-linux-updates/

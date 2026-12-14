@@ -5,10 +5,10 @@
 
 ## Откуда берётся контент
 - **Кейсы и «Обо мне»** подключаются прямо из основного `content/` (через mounts в `hugo.ru.yaml` / `hugo.en.yaml`).
-  Правишь статью в `content/ru/projects/…` — меняется обе версии сайта.
+  Правишь статью в `content/ru/articles/…` — меняется обе версии сайта.
 - **Профиль, статистика, терминал** — в `data/ru/` и `data/en/`.
-- **Разделы кейсов** (Helpdesk, Сети и почта, Бэкап) — `content/<язык>/posts/work/`.
-  Новый кейс: добавь файл в `content/<язык>/projects/` и впиши его имя в нужный раздел в `mounts()` в `hugo.ru.yaml` / `hugo.en.yaml`.
+- **Разделы кейсов** (Helpdesk, Сети и почта, Бэкап) — `content/<язык>/posts/articles/`.
+  Новый кейс: добавь файл в `content/<язык>/articles/` и впиши его имя в нужный раздел в `mounts()` в `hugo.ru.yaml` / `hugo.en.yaml`.
 
 ## Переключатель тем
 - В Nerdy — кнопки `EN/RU`, `Paper` и светлая/тёмная схема (`layouts/_partials/site/theme-toggle-float.html`).

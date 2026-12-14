@@ -1,4 +1,4 @@
 ---
-title: "Work"
+title: "Articles"
 weight: 10
 ---

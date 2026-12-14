@@ -22,9 +22,9 @@
   };
 
   var target = base + 'nerdy/';
-  var m = rel.match(/^projects\/([^\/]+)\/?$/);
-  if (m && topics[m[1]]) target = base + 'nerdy/posts/work/' + topics[m[1]] + '/' + m[1] + '/';
-  else if (/^projects(\/|$)/.test(rel)) target = base + 'nerdy/posts/';
+  var m = rel.match(/^articles\/([^\/]+)\/?$/);
+  if (m && topics[m[1]]) target = base + 'nerdy/posts/articles/' + topics[m[1]] + '/' + m[1] + '/';
+  else if (/^articles(\/|$)/.test(rel)) target = base + 'nerdy/posts/';
   else if (/^about\/?$/.test(rel)) target = base + 'nerdy/about/';
 
   var box = document.createElement('div');

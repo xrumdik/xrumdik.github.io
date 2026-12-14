@@ -1,5 +1,5 @@
 ---
-title: "Work"
+title: "Articles"
 layout: "list"
 hidemeta: true
 ---
