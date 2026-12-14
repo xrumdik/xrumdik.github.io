@@ -9,6 +9,22 @@ hidemeta: true
 
 Помогаю компаниям настроить и защитить собственную IT-инфраструктуру: серверы Linux и Windows Server, сетевые и веб-сервисы, информационная безопасность. Работаю удалённо, данные остаются у вас, на вашем сервере. Ниже услуги, которые уже можно заказать через Upwork. Список расширяется.
 
+## Настройка Windows Server и Active Directory
+
+![Настройка Windows Server и развёртывание ролей](/media/services/windows-ru.png)
+
+Windows Server под ключ: Active Directory (AD DS), DNS, DHCP, групповые политики и обновления. Разворачиваю нужные роли: файловый сервер и печать, IIS, удалённый доступ, WSUS, PKI и LAPS. Безопасная настройка, аккуратная структура AD и полная документация.
+
+{{< button href="https://www.upwork.com/services/product/development-it-a-windows-server-setup-with-active-directory-and-the-roles-you-need-2132416806646058496" >}}Заказать на Upwork{{< /button >}}
+
+## Настройка Linux-сервера и сервисов
+
+![Настройка Linux-сервера и развёртывание сервисов](/media/services/linux-ru.png)
+
+Настройка Linux-сервера и развёртывание сервисов: LEMP/LAMP, PostgreSQL и MySQL, PHP-FPM, SSL-сертификаты, приложения в Docker. Защита сервера: SSH-ключи, файрвол, обновления, Fail2ban и CrowdSec. Автоматические резервные копии и полная документация.
+
+{{< button href="https://www.upwork.com/services/product/development-it-a-secure-linux-server-with-the-services-your-business-needs-2132404367010647300" >}}Заказать на Upwork{{< /button >}}
+
 ## Почтовый сервер Mailcow
 
 ![Почтовый сервер Mailcow для бизнеса](/media/services/mailcow-ru.png)
