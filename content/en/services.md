@@ -2,7 +2,7 @@
 title: "Services"
 description: "System administrator services: Linux and Windows Server setup, mail and cloud services, information security. Remote, via Upwork."
 layout: "single"
-images: ["/media/services/mailcow-en.png"]
+images: ["/media/og-services-en.jpg"]
 ShowReadingTime: false
 hidemeta: true
 ---

@@ -53,7 +53,7 @@ buildExpired = false
       keywords = ["портфолио", "системный администратор", "devops"]
       author = "Андрей Рябинин"
       homeTitle = "Андрей Рябинин — портфолио системного администратора"
-      images = ["media/og-ru.png"]
+      images = ["media/og-ru.jpg"]
       mainSections = ["articles"]
 
       [languages.ru.params.homeInfoParams]
@@ -103,7 +103,7 @@ buildExpired = false
       keywords = ["portfolio", "System administrator", "devops"]
       author = "Andrey Ryabinin"
       homeTitle = "Andrey Ryabinin — System Administrator Portfolio"
-      images = ["media/og-en.png"]
+      images = ["media/og-en.jpg"]
       mainSections = ["articles"]
 
       [languages.en.params.homeInfoParams]

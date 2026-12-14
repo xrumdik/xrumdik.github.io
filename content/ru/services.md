@@ -2,7 +2,7 @@
 title: "Услуги"
 description: "Услуги системного администратора: настройка серверов Linux и Windows Server, почтовых и облачных сервисов, информационная безопасность. Удалённо, через Upwork."
 layout: "single"
-images: ["/media/services/mailcow-ru.png"]
+images: ["/media/og-services-ru.jpg"]
 ShowReadingTime: false
 hidemeta: true
 ---
