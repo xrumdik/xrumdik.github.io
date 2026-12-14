@@ -2,6 +2,7 @@
 title: "Windows LAPS: unique local administrator passwords"
 date: 2026-11-09
 summary: "Security, Windows LAPS, Active Directory."
+description: "Windows LAPS: every computer gets its own local administrator password that rotates automatically and is stored in Active Directory."
 ---
 
 ## About the project

@@ -2,6 +2,7 @@
 title: "Enterprise Email Setup: Securing Your Domain (SPF, DKIM, DMARC)."
 date: 2026-08-08
 summary: "DNS, Email."
+description: "Protecting your domain from email spoofing: setting up SPF, DKIM and DMARC for corporate email."
 ---
 
 ## About the project

@@ -2,6 +2,7 @@
 title: "Keycloak: single sign-on for web applications"
 date: 2026-11-12
 summary: "Keycloak, SSO, 2FA, Nextcloud, Mailcow."
+description: "Single sign-on and two-factor authentication for web applications with open source Keycloak. Examples: connecting Nextcloud and Mailcow."
 ---
 
 ## About the project

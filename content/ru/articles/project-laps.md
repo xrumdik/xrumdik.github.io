@@ -2,6 +2,7 @@
 title: "Windows LAPS: уникальные пароли локальных администраторов"
 date: 2026-11-09
 summary: "Безопасность, Windows LAPS, Active Directory."
+description: "Windows LAPS: у каждого компьютера свой пароль локального администратора, который сам меняется и хранится в Active Directory."
 ---
 
 ## О проекте

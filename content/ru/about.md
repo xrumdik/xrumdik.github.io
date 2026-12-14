@@ -1,5 +1,6 @@
 ---
 title: "Обо мне"
+description: "Андрей Рябинин — системный администратор: Linux, Windows Server, сети, безопасность, автоматизация. Собственные on-premise решения под полным контролем заказчика."
 layout: "single"
 ShowReadingTime: false
 hidemeta: true

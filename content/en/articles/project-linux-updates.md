@@ -2,6 +2,7 @@
 title: "Automatic updates for Linux"
 date: 2026-08-01
 summary: "Linux, Debian, Ubuntu, AlmaLinux, Rocky Linux, Zabbix."
+description: "Automatic updates for Debian, Ubuntu, AlmaLinux and Rocky Linux: unattended-upgrades, dnf-automatic, needrestart and a Zabbix reboot alert."
 ---
 
 ## About the project

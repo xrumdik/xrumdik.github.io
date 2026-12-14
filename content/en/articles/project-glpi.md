@@ -2,6 +2,7 @@
 title: "GLPI: From Chaos to Transparent ITIL"
 date: 2026-08-10
 summary: "IT Infrastructure Management."
+description: "How to bring order to an IT department with GLPI: one Helpdesk for requests and full asset tracking following ITIL principles."
 ---
 
 ## About the project

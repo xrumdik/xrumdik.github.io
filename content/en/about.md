@@ -1,5 +1,6 @@
 ---
 title: "About"
+description: "Andrey Ryabinin is a system administrator: Linux, Windows Server, networking, security and automation. Independent on-premise solutions under the client's full control."
 layout: "single"
 ShowReadingTime: false
 hidemeta: true

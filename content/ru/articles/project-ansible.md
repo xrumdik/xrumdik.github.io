@@ -2,6 +2,7 @@
 title: "Администрирование с Ansible"
 date: 2026-11-13
 summary: "Ansible, автоматизация, Linux, Windows Server."
+description: "Как обновлять серверы Linux и Windows Server одним способом с помощью Ansible: предварительный просмотр, отчёт и перезагрузка только там, где она нужна."
 ---
 
 ## О проекте

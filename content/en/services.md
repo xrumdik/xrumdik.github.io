@@ -1,12 +1,13 @@
 ---
 title: "Services"
-description: "Self-hosted Mailcow mail server and Nextcloud cloud storage set up on your own server. Remote system administrator."
+description: "System administrator services: Linux and Windows Server setup, mail and cloud services, information security. Remote, via Upwork."
 layout: "single"
+images: ["/media/services/mailcow-en.png"]
 ShowReadingTime: false
 hidemeta: true
 ---
 
-I set up services on your own server: your data stays with you and there are no per-user fees. I work remotely, and you can order through Upwork.
+I help companies set up and secure their own IT infrastructure: Linux and Windows Server machines, network and web services, information security. I work remotely and your data stays on your own server. Below are the services you can already order through Upwork. The list is growing.
 
 ## Mailcow mail server
 

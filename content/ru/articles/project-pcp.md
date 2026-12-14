@@ -2,6 +2,7 @@
 title: "pfSense: Настройка Captive Portal для корпоративной и гостевой Wi-Fi сетей."
 date: 2026-08-07
 summary: "Pfsense, Captive Portal, WiFi."
+description: "Настройка Captive Portal в pfSense для корпоративной и гостевой Wi-Fi сетей с изолированными VLAN."
 ---
 
 ## О проекте

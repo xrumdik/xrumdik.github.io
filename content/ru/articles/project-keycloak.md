@@ -2,6 +2,7 @@
 title: "Keycloak: единый вход для веб-приложений"
 date: 2026-11-12
 summary: "Keycloak, SSO, 2FA, Nextcloud, Mailcow."
+description: "Единый вход (SSO) и двухфакторная защита для веб-приложений на открытом Keycloak. Примеры подключения Nextcloud и Mailcow."
 ---
 
 ## О проекте

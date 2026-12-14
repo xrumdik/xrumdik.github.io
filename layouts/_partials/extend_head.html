@@ -1,0 +1,18 @@
+{{- /* Код подтверждения Google Search Console: впиши в hugo.toml [params] googleSiteVerification = "..." */ -}}
+{{- with site.Params.googleSiteVerification }}
+<meta name="google-site-verification" content="{{ . }}">
+{{- end }}
+{{- /* Структурированные данные (schema.org) */ -}}
+{{- if .IsHome }}
+<script type="application/ld+json">
+{{ dict "@context" "https://schema.org" "@type" "Person" "name" site.Title "url" site.Home.Permalink "jobTitle" (cond (eq site.Language.Lang "ru") "Системный администратор" "System administrator") "email" "mailto:andrey@ryabinin.pro" "image" (absURL "media/og-ru.png") "sameAs" (slice "https://github.com/xrumdik" "https://www.linkedin.com/in/andrey-r-97491084/" "https://www.upwork.com/freelancers/~014d571fe5a902cc48") "knowsAbout" (slice "Linux" "Windows Server" "Active Directory" "Ansible" "Zabbix" "Mailcow" "Nextcloud" "Keycloak") | jsonify (dict "noHTMLEscape" true) | safeJS }}
+</script>
+{{- else if and .IsPage (eq .Section "articles") }}
+<script type="application/ld+json">
+{{ dict "@context" "https://schema.org" "@type" "TechArticle" "headline" .Title "description" (.Description | default .Summary | plainify) "datePublished" (.Date.Format "2006-01-02") "inLanguage" site.Language.Lang "mainEntityOfPage" .Permalink "author" (dict "@type" "Person" "name" site.Title "url" site.Home.Permalink) | jsonify (dict "noHTMLEscape" true) | safeJS }}
+</script>
+{{- else if and .IsPage (eq .File.TranslationBaseName "services") }}
+<script type="application/ld+json">
+{{ dict "@context" "https://schema.org" "@type" "ProfessionalService" "name" (printf "%s — %s" site.Title .Title) "description" (.Description | plainify) "url" .Permalink "inLanguage" site.Language.Lang "areaServed" "Worldwide" "provider" (dict "@type" "Person" "name" site.Title "url" site.Home.Permalink) | jsonify (dict "noHTMLEscape" true) | safeJS }}
+</script>
+{{- end }}

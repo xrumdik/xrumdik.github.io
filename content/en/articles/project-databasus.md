@@ -2,6 +2,7 @@
 title: "Databasus: Automating Database Backups (MySQL, PostgreSQL)."
 date: 2026-08-09
 summary: "Backup."
+description: "Centralized backups of MySQL and PostgreSQL databases with Databasus: an open source tool that runs in a Docker container."
 ---
 
 ## About the project

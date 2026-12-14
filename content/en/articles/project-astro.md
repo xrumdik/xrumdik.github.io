@@ -2,6 +2,7 @@
 title: "Migrating a Website from WordPress to Astro"
 date: 2026-10-30
 summary: "Website migration, Astro, static site."
+description: "Moving a corporate website from WordPress to Astro: ready-made static pages instead of dynamic rendering and much less maintenance."
 ---
 
 ## About the Project

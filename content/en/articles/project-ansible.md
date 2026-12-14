@@ -2,6 +2,7 @@
 title: "Administration with Ansible"
 date: 2026-11-13
 summary: "Ansible, automation, Linux, Windows Server."
+description: "How to update Linux and Windows Server machines the same way with Ansible: a dry-run preview, a clear report and reboots only where needed."
 ---
 
 ## About the project

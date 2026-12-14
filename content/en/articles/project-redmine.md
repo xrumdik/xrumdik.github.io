@@ -2,6 +2,7 @@
 title: "Redmine: Unified Management Center for Projects, Tasks, and Documentation"
 date: 2026-08-10
 summary: "Project management systems. Document management."
+description: "Redmine on your own Linux server: an open source system for projects, tasks and documentation in one place."
 ---
 
 ## About the project
