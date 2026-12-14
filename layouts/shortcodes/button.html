@@ -1,0 +1,4 @@
+{{- /* Кнопка-ссылка: {{< button href="..." style="secondary" >}}Текст{{< /button >}} */ -}}
+{{- $href := .Get "href" -}}
+{{- $ext := strings.HasPrefix $href "http" -}}
+<a class="svc-btn{{ if eq (.Get "style") "secondary" }} svc-btn--secondary{{ end }}" href="{{ $href }}"{{ if $ext }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Inner | strings.TrimSpace }}</a>

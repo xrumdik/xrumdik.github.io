@@ -83,8 +83,8 @@ buildExpired = false
       weight = 20
 
     [[languages.ru.menus.main]]
-      name = "Отдых"
-      url = "/rest/"
+      name = "Услуги"
+      url = "/services/"
       weight = 30   
 
   [languages.en]
@@ -131,6 +131,6 @@ Below is a bit about me and a few case studies worth checking out.
       weight = 20
       
     [[languages.en.menus.main]]
-      name = "Hobbies"
-      url = "/en/rest/"
+      name = "Services"
+      url = "/en/services/"
       weight = 30

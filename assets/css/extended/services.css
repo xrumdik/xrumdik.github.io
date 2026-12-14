@@ -1,0 +1,24 @@
+/* Страница «Услуги»: кнопки и баннеры */
+.svc-btn {
+    display: inline-block;
+    margin: 0.25rem 0.5rem 0.25rem 0;
+    padding: 0.6rem 1.2rem;
+    border-radius: var(--radius);
+    background: var(--primary);
+    color: var(--theme);
+    font-weight: 600;
+    border: 1px solid var(--primary);
+    text-decoration: none;
+}
+.svc-btn:hover { opacity: 0.85; }
+.svc-btn--secondary {
+    background: transparent;
+    color: var(--primary);
+    border-color: var(--border);
+}
+.post-content img { border-radius: var(--radius); }
+.post-content a.svc-btn,
+.post-content a.svc-btn:hover {
+    text-decoration: none;
+    box-shadow: none;
+}

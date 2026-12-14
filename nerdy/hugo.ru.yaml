@@ -16,6 +16,9 @@ menus:
     - name: Кейсы
       pageRef: /posts
       weight: 20
+    - name: Услуги
+      pageRef: /services
+      weight: 30
 module:
   mounts:
     - source: content/ru
@@ -24,6 +27,7 @@ module:
       target: content
       files:
         - about.md
+        - services.md
     - source: ../content/ru/articles
       target: content/posts/articles/itsm
       files:
